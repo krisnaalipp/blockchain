@@ -1,0 +1,5 @@
+time=2024-07-31T16:02:42.615+07:00 level=INFO msg=Configured api=signer "audit log"=audit.log
+time=2024-07-31T16:04:04.927+07:00 level=INFO msg=Configured api=signer "audit log"=audit.log
+time=2024-07-31T16:05:27.020+07:00 level=INFO msg=Configured api=signer "audit log"=audit.log
+time=2024-07-31T16:09:00.265+07:00 level=INFO msg=Configured api=signer "audit log"=audit.log
+time=2024-07-31T17:12:27.789+07:00 level=INFO msg=Configured api=signer "audit log"=audit.log
